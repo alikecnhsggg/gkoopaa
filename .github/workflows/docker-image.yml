@@ -25,4 +25,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: ghcr.io/alikecnhsggg/arlpgo-fly:latest
+          tags: ghcr.io/alikecnhsggg/araepgo-fly:latest
